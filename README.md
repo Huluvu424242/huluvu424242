@@ -52,16 +52,16 @@ Looking for hacktoberfest coding: <a target="_blank" href="https://github.com/se
 ## :zap: My Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/Huluvu424242/accessguru-ml-research/pull/2) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
-2. 🔒 Closed issue [#1](https://github.com/Huluvu424242/accessguru-ml-research/issues/1) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
-3. 💪 Opened PR [#2](https://github.com/Huluvu424242/accessguru-ml-research/pull/2) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
-4. ℹ️ Assigned PR [#2](https://github.com/Huluvu424242/accessguru-ml-research/pull/2) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
-5. ℹ️ Labeled issue [#1](https://github.com/Huluvu424242/accessguru-ml-research/issues/1) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
-6. ❗ Opened issue [#1](https://github.com/Huluvu424242/accessguru-ml-research/issues/1) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
-7. 🔒 Closed issue [#310](https://github.com/Huluvu424242/taugts/issues/310) in [Huluvu424242/taugts](https://github.com/Huluvu424242/taugts)
-8. 🎉 Merged PR [#311](https://github.com/Huluvu424242/taugts/pull/311) in [Huluvu424242/taugts](https://github.com/Huluvu424242/taugts)
-9. 💪 Opened PR [#311](https://github.com/Huluvu424242/taugts/pull/311) in [Huluvu424242/taugts](https://github.com/Huluvu424242/taugts)
-10. ℹ️ Labeled issue [#310](https://github.com/Huluvu424242/taugts/issues/310) in [Huluvu424242/taugts](https://github.com/Huluvu424242/taugts)
+1. ℹ️ Labeled issue [#1](https://github.com/Huluvu424242/accessguru-ml-research/issues/1) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+2. ℹ️ Labeled issue [#22](https://github.com/Huluvu424242/accessguru-ml-research/issues/22) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+3. ❗ Opened issue [#22](https://github.com/Huluvu424242/accessguru-ml-research/issues/22) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+4. ℹ️ Labeled issue [#21](https://github.com/Huluvu424242/accessguru-ml-research/issues/21) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+5. ❗ Opened issue [#21](https://github.com/Huluvu424242/accessguru-ml-research/issues/21) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+6. ℹ️ Labeled issue [#20](https://github.com/Huluvu424242/accessguru-ml-research/issues/20) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+7. ❗ Opened issue [#20](https://github.com/Huluvu424242/accessguru-ml-research/issues/20) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+8. ℹ️ Labeled issue [#19](https://github.com/Huluvu424242/accessguru-ml-research/issues/19) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+9. ❗ Opened issue [#19](https://github.com/Huluvu424242/accessguru-ml-research/issues/19) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
+10. ℹ️ Labeled issue [#18](https://github.com/Huluvu424242/accessguru-ml-research/issues/18) in [Huluvu424242/accessguru-ml-research](https://github.com/Huluvu424242/accessguru-ml-research)
 <!--END_SECTION:activity-->
 
 
